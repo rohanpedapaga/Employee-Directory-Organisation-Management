@@ -1,0 +1,37 @@
+# Compiled binaries and executables
+*.exe
+*.out
+*.app
+
+# Object files and debug symbols
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dll
+*.lib
+*.so
+*.dylib
+
+# Local SQLite database files (created/populated at runtime)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# IDE / Editor directories and caches
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
